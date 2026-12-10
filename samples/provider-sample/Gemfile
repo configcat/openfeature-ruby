@@ -1,3 +1,4 @@
 source "https://rubygems.org"
 
+gem "configcat", "~> 9.0"
 gem "configcat-openfeature-provider", path: "../../../"

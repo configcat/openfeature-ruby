@@ -1,25 +1,36 @@
 PATH
   remote: ../../..
   specs:
-    configcat (8.0.1)
-      concurrent-ruby (~> 1.1)
-      semantic (~> 1.6)
-    configcat-openfeature-provider (0.1.0)
-      configcat (~> 8.0.1)
-      openfeature-sdk (~> 0.4.0)
+    configcat-openfeature-provider (0.2.1)
+      configcat (~> 9.0)
+      logger (~> 1.7)
+      openfeature-sdk (~> 0.6)
 
 GEM
   remote: https://rubygems.org/
   specs:
-    concurrent-ruby (1.3.5)
-    openfeature-sdk (0.4.0)
+    concurrent-ruby (1.3.8)
+    configcat (9.0.1)
+      concurrent-ruby (~> 1.1)
+      semantic (~> 1.6)
+    logger (1.7.0)
+    openfeature-sdk (0.8.1)
     semantic (1.6.1)
 
 PLATFORMS
   x64-mingw-ucrt
 
 DEPENDENCIES
+  configcat (~> 9.0)
   configcat-openfeature-provider!
 
+CHECKSUMS
+  concurrent-ruby (1.3.8) sha256=b2f1be836e968ccc78ccfce277ea79c72a88633f22306782c16ff23fb415d1e1
+  configcat (9.0.1) sha256=d194843cf0ae78fd8f729a950f1acaa951f2a26888b60c6400b96a28ffd24f65
+  configcat-openfeature-provider (0.2.1)
+  logger (1.7.0) sha256=196edec7cc44b66cfb40f9755ce11b392f21f7967696af15d274dde7edff0203
+  openfeature-sdk (0.8.1) sha256=848384105923a686e93c154a445c60df5c540a99926a5c75c6d9c41201e24cda
+  semantic (1.6.1) sha256=3cdbb48f59198ebb782a3fdfb87b559e0822a311610db153bae22777a7d0c163
+
 BUNDLED WITH
-   2.6.9
+  4.0.20
