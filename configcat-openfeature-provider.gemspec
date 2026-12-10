@@ -39,6 +39,6 @@ Gem::Specification.new do |spec|
 
   spec.add_development_dependency "rake", "~> 13.0"
   spec.add_development_dependency "rspec", "~> 3.12"
-  spec.add_development_dependency "standard"
-  spec.add_development_dependency "standard-performance"
+  spec.add_development_dependency "standard", "~> 1.51"
+  spec.add_development_dependency "standard-performance", "~> 1.9"
 end
